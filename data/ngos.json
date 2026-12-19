@@ -1,0 +1,158 @@
+[
+  {
+    "name": "CRY - Child Rights and You",
+    "category": "child-welfare",
+    "description": "Child rights, education, child welfare",
+    "area": "Lower Parel",
+    "website": "https://www.cry.org",
+    "address": "189/A Anand Estate, Sane Guruji Marg, Mumbai 400011",
+    "phone": "022 23008562"
+  },
+  {
+    "name": "Smile Foundation",
+    "category": "child-welfare",
+    "description": "Education, healthcare, livelihood",
+    "area": "Vile Parle East",
+    "website": "https://www.smilefoundationindia.org"
+  },
+  {
+    "name": "Abhilasha Foundation",
+    "category": "child-welfare",
+    "description": "Children, education, health, women and youth development",
+    "area": "Borivali West"
+  },
+  {
+    "name": "Rotary Royales Foundation",
+    "category": "child-welfare",
+    "description": "Education, health, environment, women, elderly and disability support",
+    "area": "Mumbai"
+  },
+  {
+    "name": "YUVA India",
+    "category": "youth-volunteering",
+    "description": "Youth empowerment and community development",
+    "area": "BKC",
+    "website": "https://www.yuvaindia.org"
+  },
+  {
+    "name": "ConnectFor",
+    "category": "youth-volunteering",
+    "description": "Volunteer opportunities and social projects",
+    "area": "Charni Road",
+    "website": "https://connectfor.org"
+  },
+  {
+    "name": "Marpu Foundation",
+    "category": "youth-volunteering",
+    "description": "Social and environmental campaigns, volunteering",
+    "area": "Mumbai"
+  },
+  {
+    "name": "Youth On The Move",
+    "category": "youth-volunteering",
+    "description": "Youth-focused community activities",
+    "area": "Mulund West"
+  },
+  {
+    "name": "Akshara Centre",
+    "category": "women-disability",
+    "description": "Women's empowerment, gender equality, community work",
+    "area": "Dadar West",
+    "website": "https://www.aksharacentre.org"
+  },
+  {
+    "name": "Manav Seva Mahila Sanman & Handicap Charitable Sanstha",
+    "category": "women-disability",
+    "description": "Women and persons with disabilities",
+    "area": "Andheri East"
+  },
+  {
+    "name": "Trishul",
+    "category": "women-disability",
+    "description": "Women empowerment and community programmes",
+    "area": "Versova"
+  },
+  {
+    "name": "Bombay SPCA",
+    "category": "animal-care",
+    "description": "Animal shelter, rescue and veterinary care",
+    "area": "Parel",
+    "address": "Rau Road, Parel, Mumbai 400012",
+    "phone": "022 24137518"
+  },
+  {
+    "name": "Welfare of Stray Dogs",
+    "category": "animal-care",
+    "description": "Stray dog sterilisation, vaccination and rescue",
+    "area": "Mumbai"
+  },
+  {
+    "name": "Shanti Avedna Sadan",
+    "category": "elderly-end-of-life",
+    "description": "Hospice and palliative care for terminally ill patients",
+    "area": "Bandra"
+  },
+  {
+    "name": "Dignity Foundation",
+    "category": "elderly-end-of-life",
+    "description": "Support and care for senior citizens",
+    "area": "Mumbai",
+    "website": "https://www.dignityfoundation.com"
+  },
+  {
+    "name": "Akshaya Chaitanya",
+    "category": "food-relief",
+    "description": "Food distribution, meals for disadvantaged communities",
+    "area": "Byculla"
+  },
+  {
+    "name": "United Way of Mumbai",
+    "category": "community-welfare",
+    "description": "Community development, volunteering, health, education",
+    "area": "Andheri West",
+    "website": "https://www.uwmumbai.org"
+  },
+  {
+    "name": "Swades Foundation",
+    "category": "community-welfare",
+    "description": "Community empowerment, education, health",
+    "area": "Worli",
+    "website": "https://www.swadesfoundation.org"
+  },
+  {
+    "name": "Happy To Help NGO",
+    "category": "community-welfare",
+    "description": "Community assistance and social welfare",
+    "area": "Sakinaka"
+  },
+  {
+    "name": "Help Other NGO",
+    "category": "community-welfare",
+    "description": "Community and social assistance",
+    "area": "Ghatkopar West"
+  },
+  {
+    "name": "Udan Foundation",
+    "category": "community-welfare",
+    "description": "Community and social welfare activities",
+    "area": "Parel"
+  },
+  {
+    "name": "Kokan NGO India",
+    "category": "community-welfare",
+    "description": "Community welfare and social development",
+    "area": "Dadar East"
+  },
+  {
+    "name": "Shri Gouri Pratishthan",
+    "category": "community-welfare",
+    "description": "Community service, health camps, festivals, youth activities",
+    "area": "Colaba"
+  },
+  {
+    "name": "Shri Omkar Seva Sahakari Sanstha",
+    "category": "community-welfare",
+    "description": "Community welfare initiatives",
+    "area": "Mumbai 400011"
+  }
+]
